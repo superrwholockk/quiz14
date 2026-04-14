@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>results</title>
+    <link rel='stylesheet' href='/stylesheets/style.css'/>
+</head>
+<body>
+<h1>შედეგი</h1>
+<h2>თქვენი ქულაა: <%= score %></h2>
+<% if(score === total){ %>
+    <h3> გილოცავთ,თქვენ აიღეთ მაქსიმალური ქულა!</h3>
+<% }else{ %>
+    <h2>თითქმის გამოიცანით,თავიდან სცადეთ!</h2>
+<% } %>
+<a href="/">დაიწყე თავიდან</a>
+</form>
+</body>
+</html>

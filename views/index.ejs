@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>quiz</title>
+    <link rel='stylesheet' href='/stylesheets/style.css'/>
+</head>
+<body>
+<h1>ონლაინ ქვიზი</h1>
+
+<form action="/submit" method="POST">
+
+    <% questions.forEach((question) => { %>
+        <h3><%= question.text %></h3>
+        <% question.options.forEach((option, index) => { %>
+        <div>
+            <input
+                    type="radio"
+                    id="q<%= question.id %>-<%= index %>"
+                    name="q<%= question.id %>"
+                    value="<%= index %>"
+                    required/>
+            <label for="q<%= question.id %>-<%= index %>">
+                <%= option %>
+            </label>
+        </div>
+
+        <% }) %>
+    <% }) %>
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>
